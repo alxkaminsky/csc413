@@ -1,3 +1,7 @@
+## Full vs Sparse Attention transformers For Amazon Review Sentiment Analysis
+
+Refer to trainAmazonClassifier.py for implementation of this project.
+
 This project fine-tunes a BERT encoder with a binary classification head on the amazon dataset to perform sentiment analysis.
 This project also experiments with local and strided attention patterns. All 3 models are bench marked on test set accuracy
 and the time took for training.

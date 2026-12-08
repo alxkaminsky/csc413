@@ -349,9 +349,9 @@ test_model(model, test_dataset, 8, None)
 
 # ========= TRAIN MODEL WITH strided-ATTENTION TRANSFORMER ==========
 """
-//choose from either sparse method below:
-//model = AmazonSentimentClassifier(sparseMethod = "local", window=8, stride=1)
-//model = AmazonSentimentClassifier(sparseMethod = "strided", window=None, stride=2)
+#choose from either sparse method below:
+#model = AmazonSentimentClassifier(sparseMethod = "local", window=8, stride=1)
+#model = AmazonSentimentClassifier(sparseMethod = "strided", window=None, stride=2)
 
 bestCheckpoint = train(model, 7, training_dataset, validation_dataset, 8)
 model.load_state_dict(
