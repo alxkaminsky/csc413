@@ -1,0 +1,12 @@
+(VALIDATION BATCH): curr epoch 0: accuracy=0.9260 took: 36.19 minutes
+Saved best checkpoint from epoch 1: 92.6044%
+(VALIDATION BATCH): curr epoch 1: accuracy=0.9338 took: 36.26 minutes
+Saved best checkpoint from epoch 2: 93.3756%
+(VALIDATION BATCH): curr epoch 2: accuracy=0.9347 took: 36.03 minutes
+Saved best checkpoint from epoch 3: 93.4689%
+(VALIDATION BATCH): curr epoch 3: accuracy=0.9314 took: 36.05 minutes
+(VALIDATION BATCH): curr epoch 4: accuracy=0.9291 took: 35.99 minutes
+(VALIDATION BATCH): curr epoch 5: accuracy=0.9315 took: 36.02 minutes
+(VALIDATION BATCH): curr epoch 6: accuracy=0.9223 took: 36.03 minutes
+2026-12-06_01-30-36 - training took 252.59 minutes.
+used window of: 8
