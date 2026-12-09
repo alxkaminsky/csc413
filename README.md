@@ -191,9 +191,7 @@ styles that are underrepresented in the data. To reduce these risks, low-confide
 pass a separate toxicity filter before being shown to users.
 
 ## General Limitations
-
 The following are general limitations that apply to all three models:
-
 1. Ambiguity: Any form of ambiguity can mislead our models. This includes cases such as sarcasm or mixed reviews. In such cases, the models
    would take the phrase literally or choose a sentiment without confidence. As this is a problem that humans also often struggle with, the solution
    would be to develop a much more complex model that can detect tone and understand external context. This could be achieved by adding more
@@ -201,11 +199,12 @@ The following are general limitations that apply to all three models:
 2. Truncation: Our models enforce a 256-token limit, and any tokens past this point are truncated. If the central part of a
    review comes after 256 tokens, the models would miss crucial information, resulting in an inaccurate predicted sentiment. The only way to avoid this
    would be to enforce a maximum word count for reviews.
-   Sparse Attention Limitations:
-   Depending on the sentence structure, local and strided sparse attention patterns are polar opposites:
-3. Local attention: if the distance between the words that contribute most to the review's sentiment is greater than the local window radius,
+   
+## Sparse Attention Limitations:
+Depending on the sentence structure, local and strided sparse attention patterns are polar opposites:
+1. Local attention: if the distance between the words that contribute most to the review's sentiment is greater than the local window radius,
    the local attention model would miss this relationship. The solution would be to increase the window radius.
-4. Strided attention: if consecutive words of a phrase matter most together for the review's sentiment, a large enough stride can skip this entire
+2. Strided attention: if consecutive words of a phrase matter most together for the review's sentiment, a large enough stride can skip this entire
    phrase. The solution would be to decrease the stride.
 
 ## Authors:
